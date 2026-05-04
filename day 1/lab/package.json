@@ -1,0 +1,11 @@
+{
+  "name": "iti-testing-project",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "devDependencies": {
+    "jasmine": "^6.2.0",
+    "jest": "^30.3.0"
+  }
+}
